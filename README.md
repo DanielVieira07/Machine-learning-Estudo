@@ -24,4 +24,10 @@ na Califórnia a partir de atributos como renda, localização e número de côm
 |---|---|
 | Regressão Linear | ~68.627 |
 | Árvore de Decisão | ~71.357 |
-| Random Forest | 63.029 | RandomizedSearchCV
+| Random Forest | ~50.378 |
+
+**Resultados (RMSE na RandomizedSearchCV)
+| modelo | RMSE |
+|---|---|
+| Maquina de Vetor de Suporte| 63.029 |
+
