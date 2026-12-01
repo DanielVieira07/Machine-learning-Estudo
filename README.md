@@ -29,5 +29,5 @@ na Califórnia a partir de atributos como renda, localização e número de côm
 **Resultados (RMSE na RandomizedSearchCV)**
 | modelo | RMSE |
 |---|---|
-| Maquina de Vetor de Suporte| 63.029 |
+| Maquina de Vetor de Suporte| ~63.029 |
 
